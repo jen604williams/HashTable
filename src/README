@@ -1,0 +1,4 @@
+To build:
+    g++ -std=c++20 -Iinc src/main.cpp src/UiManager.cpp -o main.out
+To run:
+    .main.out
